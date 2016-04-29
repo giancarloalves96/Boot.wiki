@@ -9,4 +9,4 @@ Foram cinco classes implementadas, que serão descritas a seguir:
 - Initial: classe que herda de JFrame, ou seja, representa uma janela no programa. Ela é a principal janela do programa, e é responsável pela interação do usuário com as notas existentes e pela criação de novas notas. Fornece opções de ordenar as notas por nome e data, filtrar as notas por tags ou nome, editar nome e tags das notas, criar uma nova nota ou editar uma nota existente. Ela chama as classes Filters e Notepad para realizar as tarefas referentes a edição e criação de notas, passando um objeto Note (por referência, já que não é tipo fundamental) e capturando os eventos de fechamento das janelas de edição, de modo a atualizar o banco de notas.
 - Main: classe simples, que cria uma nova tela Initial para o programa.
 
-Dentro de poucas horas o vídeo estará disponível!
+O vídeo explicativo está no último commit.
